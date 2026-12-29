@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>The Thomas &amp; Close Family — Ancestral Places (c. 1437–2023)</name>
-    <description>57 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
+    <description>59 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
     <Style id="style-grandparents"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle><LineStyle><color>ff0074e3</color><width>2.5</width></LineStyle></Style>
     <Style id="style-thomas"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle><LineStyle><color>ffe8731a</color><width>2.5</width></LineStyle></Style>
     <Style id="style-stuart"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle><LineStyle><color>ff6b7900</color><width>2.5</width></LineStyle></Style>
@@ -31,6 +31,16 @@ People: Jennie Aspinall (née Thomas), William Stuart “Bill” Thomas
 
 Recorded Companies House residence of Bill Thomas while Director of The Liverpool and London Trade Protection Society Limited.]]></description>
         <Point><coordinates>-3.0596,53.5245,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gerna Farm, Downham</name>
+        <styleUrl>#style-grandparents</styleUrl>
+        <description><![CDATA[Address: Clitheroe, Ribble Valley, Lancashire (BB7 4BJ)
+Dates: c. 1990s–Present
+People: Jennifer K. “Jennie” Aspinall (née Thomas)
+
+Ribble Valley home beneath Pendle Hill where Jennifer K. “Jennie” Aspinall (née Thomas) and Joseph Colin Aspinall settled (recorded in the August 2011 Downham Village Newsletter), carrying the Thomas & Close maternal line inland from the Mersey coast.]]></description>
+        <Point><coordinates>-2.3335,53.8908,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>Lower House, Sugnall Parva, Eccleshall</name>
@@ -94,6 +104,16 @@ People: Robert Keys (& Anne), Capt. William Thomas Snr, Eliza Thomas (née Keys)
 
 Deep-water Pembrokeshire port where Capt. William Thomas Snr & Eliza Keys settled (address 'Milford' on Cert #47766), birthplace of Capt. William Henry Thomas (1835, TNA BT 122/10) and sister Caroline Eliza, and Steynton burial place of grandfather Robert Keys (31 Aug 1840, aged 66).]]></description>
         <Point><coordinates>-5.0341,51.7128,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Port of New Ross &amp; Waterford</name>
+        <styleUrl>#style-thomas</styleUrl>
+        <description><![CDATA[Address: County Wexford / Waterford Estuary, Ireland
+Dates: 1822–1865
+People: Capt. William Thomas Snr, Eliza Thomas (née Keys), Robert Keys (& Anne)
+
+Irish Sea river port on the Barrow estuary that served as home port for six consecutive vessels commanded by Capt. William Thomas Snr across 35 years (1822–57: William, Margaritt, Tottinham, Betsy, and the 188-ton Emma ON 26024, later commanded by eldest son Capt. John Key Thomas 1855–65), and maritime hub of brother-in-law John Cherry Barnes of Waterford (m. Ann Jane Key, 21 Feb 1825).]]></description>
+        <Point><coordinates>-6.9447,52.3965,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>17 Queen Anne St, 121 Park St &amp; St Barnabas, Toxteth Park</name>
@@ -528,7 +548,7 @@ Clwydian valley church where Caerwys merchant David Jones married Lancashire-bor
     <Folder>
       <name>Close — Stockton &amp; Swaledale (1640–1988)</name>
       <Placemark>
-        <name>Stockton-on-Tees</name>
+        <name>48 Bath Lane &amp; Stockton-on-Tees</name>
         <styleUrl>#style-close</styleUrl>
         <description><![CDATA[Address: County Durham
 Dates: 1871–1950s
@@ -780,6 +800,16 @@ Home of Adah Jeanette Emily Griffith-Jones (older sister of Monica Mary) and her
         <name>St Andrew&apos;s, Grinton-in-Swaledale → Stockton-on-Tees</name>
         <styleUrl>#style-close</styleUrl>
         <LineString><tessellate>1</tessellate><coordinates>-1.9301,54.3806,0 -1.3187,54.5685,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Milford Haven → Port of New Ross &amp; Waterford</name>
+        <styleUrl>#style-thomas</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-5.0341,51.7128,0 -6.9447,52.3965,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>35 Mark Road, Hightown → Gerna Farm, Downham</name>
+        <styleUrl>#style-grandparents</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-3.0596,53.5245,0 -2.3335,53.8908,0</coordinates></LineString>
       </Placemark>
     </Folder>
   </Document>
