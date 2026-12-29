@@ -78,3 +78,16 @@ When asked to audit or reconcile drift between the two family apps:
 2. Compare CSS tokens and custom classes in `<style>`.
 3. Compare JS UI functions (`personRowHTML`, `renderPedigree`, `renderPedigreeTree`, `renderFanChart`, `openPerson`, `switchModalTab`, `renderInteractivePlacesMap`, lightboxes).
 4. Report a concise table of differences split into **Drift to fix** vs. **Intentional repo-specific differences**, then sync the approved fixes across both repos.
+
+## Free UK Genealogy Research Sources & Workflows
+
+High-value free primary-source databases and workflows worth checking whenever researching UK ancestors:
+
+- **GOV.UK Probate Calendar** (`probatesearch.service.gov.uk`): Free pre-1967 calendar page images print exact death dates, street addresses, occupations, estate values, and executors' names & relationships (post-1967 entries still give exact death dates & addresses). Great for enriching 1858–1990s ancestors and capturing primary calendar scans.
+- **LancashireBMD** (`lancashirebmd.org.uk`) *(and sibling UKBMD county indexes such as CheshireBMD, YorkshireBMD, NorthWalesBMD, etc.)*: Free county BMD indexes that frequently reveal exact church names for marriages and mother's maiden names before 1911 (which GRO/FreeBMD indexes omit).
+- **Archive.org Trade Directories** (Kelly's, Slater's, Mannex's, Post Office directories): Free digitized street-by-street and trade listings — ideal for locating Victorian/Edwardian tradespeople, shops, pubs, and exact street addresses.
+- **FamilySearch Pre-Filled Deep Links** (`familysearch.org`): The user has a free FamilySearch account signed in with Google on their device. Because remote agents cannot sign into FamilySearch directly, when public sites (FreeBMD, FreeCEN, FreeREG, county OPCs) have gaps, give the user pre-filled search links (`https://www.familysearch.org/search/record/results?q.givenName=...&q.surname=...&q.birthLikeDate.from=...&q.birthLikeDate.to=...&q.anyPlace=...`) so they can tap and send screenshots back. For common names, tighten results with `&q.surname.exact=on` and spouse/parish/collection filters (e.g., `&q.spouseGivenName=...`). Especially valuable for:
+  1. **1841–1911 England & Wales Census households** missing from FreeCEN (full sibling lists, exact birth parishes, occupations, in-laws/grandparents in the household).
+  2. **Pre-1837 parish baptisms, marriages, and burials** where FreeREG/OPC coverage is patchy.
+  3. **Disambiguating common names & brick walls** across consecutive censuses or parish clusters.
+  4. **Indexed civil registration, probate, and military leads** to verify against primary sources.
