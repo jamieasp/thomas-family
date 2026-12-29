@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>The Thomas &amp; Close Family — Ancestral Places (c. 1437–2023)</name>
-    <description>61 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
+    <description>62 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
     <Style id="style-grandparents"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle><LineStyle><color>ff0074e3</color><width>2.5</width></LineStyle></Style>
     <Style id="style-thomas"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle><LineStyle><color>ffe8731a</color><width>2.5</width></LineStyle></Style>
     <Style id="style-stuart"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle><LineStyle><color>ff6b7900</color><width>2.5</width></LineStyle></Style>
@@ -23,13 +23,23 @@ Final home and churchyard resting place of William Stuart “Bill” Thomas (d. 
         <Point><coordinates>-2.6524,52.3133,0</coordinates></Point>
       </Placemark>
       <Placemark>
+        <name>Brackenwood, St George&apos;s Rd, Hightown</name>
+        <styleUrl>#style-grandparents</styleUrl>
+        <description><![CDATA[Address: Merseyside (L38 3RT)
+Dates: 1960s–c. 1987
+People: William Stuart “Bill” Thomas, Heather Doreen Thomas (née Close), Jennifer K. Stuart “Jennie” Aspinall (née Thomas)
+
+Family home of Bill Thomas and his children (Jennie, Matthew, and Patrick) on the exact same Hightown road and postcode (L38 3RT) as Grandpa Alan and Granny Marie's Briar Cottage, before Bill and Eva bought 35 Mark Road around 1987.]]></description>
+        <Point><coordinates>-3.0635,53.5255,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
         <name>35 Mark Road, Hightown</name>
         <styleUrl>#style-grandparents</styleUrl>
         <description><![CDATA[Address: Merseyside (L38 0BG)
 Dates: c. 1987–1993+
 People: William Stuart “Bill” Thomas
 
-Hightown home bought by Bill and Eva Thomas around 1987 (succeeding the earlier family home, Brackenwood) and recorded on Companies House while Bill served as Director of The Liverpool and London Trade Protection Society Limited until November 1993.]]></description>
+Hightown home bought by Bill and Eva Thomas around 1987 (succeeding the earlier family home, Brackenwood on St George's Road) and recorded on Companies House while Bill served as Director of The Liverpool and London Trade Protection Society Limited until November 1993.]]></description>
         <Point><coordinates>-3.0596,53.5245,0</coordinates></Point>
       </Placemark>
       <Placemark>
@@ -82,7 +92,7 @@ Seafront Waterloo home of Alan Thomas and Monica Marie (“Marie”) Thomas née
 Dates: 1963–1992
 People: Alan Thomas, Monica Marie “Marie” Thomas (née Stuart)
 
-Coastal Hightown home of Alan Thomas (d. 15 May 1978) and Monica Marie (“Marie”) Thomas née Stuart (d. 20 Mar 1992), where they moved from Marine Crescent, Waterloo in 1963.]]></description>
+Coastal Hightown home of Alan Thomas (d. 15 May 1978) and Monica Marie (“Marie”) Thomas née Stuart (d. 20 Mar 1992), where they moved from Marine Crescent, Waterloo in 1963 — on the exact same road and postcode (L38 3RT) as Bill's family home, Brackenwood.]]></description>
         <Point><coordinates>-3.0631,53.5262,0</coordinates></Point>
       </Placemark>
       <Placemark>
@@ -832,9 +842,9 @@ Home of Adah Jeanette Emily Griffith-Jones (older sister of Monica Mary) and her
         <LineString><tessellate>1</tessellate><coordinates>-5.0341,51.7128,0 -6.9447,52.3965,0</coordinates></LineString>
       </Placemark>
       <Placemark>
-        <name>Hightown → Barley, Pendle</name>
+        <name>Brackenwood, St George&apos;s Rd, Hightown → Barley, Pendle</name>
         <styleUrl>#style-grandparents</styleUrl>
-        <LineString><tessellate>1</tessellate><coordinates>-3.0631,53.5262,0 -2.2665,53.8565,0</coordinates></LineString>
+        <LineString><tessellate>1</tessellate><coordinates>-3.0635,53.5255,0 -2.2665,53.8565,0</coordinates></LineString>
       </Placemark>
       <Placemark>
         <name>Barley, Pendle → Gerna Farm, Downham</name>
