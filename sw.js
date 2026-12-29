@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thomas-family-v1';
+const CACHE_NAME = 'thomas-family-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
