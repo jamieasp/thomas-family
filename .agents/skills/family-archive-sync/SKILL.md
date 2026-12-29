@@ -66,6 +66,8 @@ Whenever you modify any of the following in one repo, port the equivalent change
 ## Content Quality Check (Per Repo)
 
 - Whenever notable new discoveries, ancestors, places, stories, archival photos, or primary documents are added to a repo, check the **narrative arc** at the top of that repo's **Stories** tab and update it if the new material adds a meaningful chapter, date range, location, or highlight.
+- Whenever new ancestral places, residences, parishes, churches, or migration paths are discovered, add them to `PLACES` (with coordinates and linked `people`) and `MIGRATIONS` (where relevant) so the **Places** list, interactive map, and KML export stay complete.
+- The People-page imagery icon (`personHasImagery`) is reserved for **true historical imagery** (portraits, scanned wills, certificates, engravings, headstones) — not modern place photos. Tag any modern place photo in `DOC_SCANS` with `"modernPlace": true`.
 
 ## Parity Audit Procedure
 

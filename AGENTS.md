@@ -15,3 +15,6 @@ This repository (`jamieasp/thomas-family`) is one of two sibling family tree Pro
 
 ## 3. Keep the Stories Tab Narrative Arc Up to Date
 - Whenever notable new discoveries, ancestors, places, stories, archival photos, or primary documents are added to this archive, check the **narrative arc** at the top of the **Stories** tab and update it if the new material adds an important chapter, date span, location, or highlight.
+
+## 4. Keep the Places List & Map Up to Date
+- Whenever new ancestral places, residences, parishes, churches, or migration paths are discovered, add them to `PLACES` (with coordinates and linked `people`) and `MIGRATIONS` (where relevant) so the **Places** list, interactive map, and KML export stay complete.

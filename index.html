@@ -857,6 +857,7 @@ const DOC_SCANS = {
   },
   "solva_harbour": {
     "id": "solva_harbour",
+    "modernPlace": true,
     "title": "Solva Harbour, Pembrokeshire — Birthplace of Capt. William Thomas Snr (1797)",
     "ref": "Solva (Solfach), Pembrokeshire, Wales · CC BY-SA 3.0 (TR001 / Wikimedia Commons)",
     "src": "images/solva-harbour.jpg",
@@ -879,6 +880,7 @@ const DOC_SCANS = {
   },
   "st_garmons_llanarmon": {
     "id": "st_garmons_llanarmon",
+    "modernPlace": true,
     "title": "St Garmon’s Church, Llanarmon-yn-Iâl, Denbighshire",
     "ref": "Llanarmon-yn-Iâl, North Wales · CC BY-SA 2.0 (Wikimedia Commons)",
     "src": "images/st-garmons-llanarmon.jpg",
@@ -901,6 +903,7 @@ const DOC_SCANS = {
   },
   "shrewsbury_school": {
     "id": "shrewsbury_school",
+    "modernPlace": true,
     "title": "Shrewsbury School — Main Building",
     "ref": "Shrewsbury, Shropshire · CC BY-SA 3.0 (Gnesener1900 / Wikimedia Commons)",
     "src": "images/shrewsbury-school.jpg",
@@ -923,6 +926,7 @@ const DOC_SCANS = {
   },
   "little_hereford_church": {
     "id": "little_hereford_church",
+    "modernPlace": true,
     "title": "St Mary Magdalene Church, Little Hereford, Herefordshire",
     "ref": "Little Hereford, Herefordshire · CC BY-SA 2.0 (Peter Whatley / Geograph)",
     "src": "images/little-hereford-church.jpg",
@@ -945,6 +949,7 @@ const DOC_SCANS = {
   },
   "downham_village": {
     "id": "downham_village",
+    "modernPlace": true,
     "title": "Downham Village, Ribble Valley, Lancashire",
     "ref": "Downham, Clitheroe, Lancashire · CC BY-SA 2.0 (Alan Fleming / Geograph)",
     "src": "images/downham-village.jpg",
@@ -6614,7 +6619,9 @@ function initials(name) {
 
 function switchView(view, opts) {
   const skipHistory = opts && opts.skipHistory;
-  const changed = view !== currentView || Boolean(activePersonId);
+  const forceTreeRender = opts && opts.forceTreeRender;
+  const viewChanged = view !== currentView;
+  const changed = viewChanged || Boolean(activePersonId);
   if (view !== 'tree' && treeFullscreen) toggleTreeFullscreen();
   currentView = view;
 
@@ -6642,11 +6649,16 @@ function switchView(view, opts) {
     }
   });
   if (view === 'tree') {
-    renderTreeExplorer();
-    requestAnimationFrame(() => fitTree(treeMode === 'fan' || treeBranch !== 'all' || treeFocusId !== 'jamie'));
+    const stage = document.getElementById('tree-stage');
+    const treeRendered = stage && stage.childElementCount > 0;
+    if (viewChanged || !treeRendered || forceTreeRender) {
+      renderTreeExplorer();
+      requestAnimationFrame(() => fitTree(treeMode === 'fan' || treeBranch !== 'all' || treeFocusId !== 'jamie'));
+    }
   }
   if (view === 'map') {
-    requestAnimationFrame(() => renderInteractivePlacesMap(true));
+    const shouldFitMap = viewChanged || !leafletMap;
+    requestAnimationFrame(() => renderInteractivePlacesMap(shouldFitMap));
   }
   if (!skipHistory) {
     if (activePersonId) hideModal();
@@ -7307,7 +7319,7 @@ function showInTree(id) {
   if (treeBranch !== 'all' && !subtreeMatchesBranch(id, treeBranch)) {
     setTreeBranch('all');
   }
-  switchView('tree');
+  switchView('tree', { forceTreeRender: true });
   requestAnimationFrame(() => fitTree(true));
 }
 
@@ -8098,8 +8110,8 @@ function avatarHTML(p, sizeClass = 'w-10 h-10') {
 
 function personHasImagery(p) {
   if (p.avatar) return true;
-  if ((p.docScans || []).some(id => DOC_SCANS[id])) return true;
-  if ((p.records || []).some(r => r.docScan && DOC_SCANS[r.docScan])) return true;
+  if ((p.docScans || []).some(id => DOC_SCANS[id] && !DOC_SCANS[id].modernPlace)) return true;
+  if ((p.records || []).some(r => r.docScan && DOC_SCANS[r.docScan] && !DOC_SCANS[r.docScan].modernPlace)) return true;
   return false;
 }
 
