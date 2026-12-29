@@ -63,6 +63,10 @@ Whenever you modify any of the following in one repo, port the equivalent change
    - If modifying `thomas-family` HTML classes, confirm every Tailwind class exists in its inline stylesheet.
 4. **Commit & push both**: When the user asks to push, pull `--rebase` and push both repos with matching commit messages.
 
+## Content Quality Check (Per Repo)
+
+- Whenever notable new discoveries, ancestors, places, stories, archival photos, or primary documents are added to a repo, check the **narrative arc** at the top of that repo's **Stories** tab and update it if the new material adds a meaningful chapter, date range, location, or highlight.
+
 ## Parity Audit Procedure
 
 When asked to audit or reconcile drift between the two family apps:

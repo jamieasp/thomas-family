@@ -12,3 +12,6 @@ This repository (`jamieasp/thomas-family`) is one of two sibling family tree Pro
   3. If a change is intentionally specific to `thomas-family`, note that briefly so the user knows why it was not mirrored.
 - Before pushing UI/feature changes, check `git log -n 5 --oneline` on the sibling repo to avoid introducing drift.
 - Note: `thomas-family/index.html` uses precompiled inline Tailwind CSS, so verify any newly added utility classes exist in its `<style>` block.
+
+## 3. Keep the Stories Tab Narrative Arc Up to Date
+- Whenever notable new discoveries, ancestors, places, stories, archival photos, or primary documents are added to this archive, check the **narrative arc** at the top of the **Stories** tab and update it if the new material adds an important chapter, date span, location, or highlight.
