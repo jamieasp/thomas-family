@@ -8803,6 +8803,7 @@ function bindTreeViewportEvents() {
   const pointers = new Map();
   let capturedId = null;
   let lastPinchDist = null;
+  let lastPinchMid = null;
   let downPos = null;
 
   vp.addEventListener('pointerdown', e => {
@@ -8812,10 +8813,12 @@ function bindTreeViewportEvents() {
       treeDragMoved = false;
       downPos = { x: e.clientX, y: e.clientY };
       lastPinchDist = null;
+      lastPinchMid = null;
     } else if (pointers.size === 2) {
       treeDragMoved = true;
       const pts = [...pointers.values()];
       lastPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+      lastPinchMid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
     }
   });
 
@@ -8843,13 +8846,19 @@ function bindTreeViewportEvents() {
     } else if (pointers.size === 2) {
       const pts = [...pointers.values()];
       const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+      const mid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
+      if (lastPinchMid) {
+        treeTransform.x += mid.x - lastPinchMid.x;
+        treeTransform.y += mid.y - lastPinchMid.y;
+      }
       if (lastPinchDist && dist > 10) {
         const rect = vp.getBoundingClientRect();
-        const cx = (pts[0].x + pts[1].x) / 2 - rect.left;
-        const cy = (pts[0].y + pts[1].y) / 2 - rect.top;
-        zoomTree(dist / lastPinchDist, cx, cy);
+        zoomTree(dist / lastPinchDist, mid.x - rect.left, mid.y - rect.top);
+      } else if (lastPinchMid) {
+        applyTreeTransform();
       }
       lastPinchDist = dist;
+      lastPinchMid = mid;
     }
   });
 
@@ -8859,7 +8868,10 @@ function bindTreeViewportEvents() {
       capturedId = null;
     }
     pointers.delete(e.pointerId);
-    if (pointers.size < 2) lastPinchDist = null;
+    if (pointers.size < 2) {
+      lastPinchDist = null;
+      lastPinchMid = null;
+    }
   };
   window.addEventListener('pointerup', endPtr);
   window.addEventListener('pointercancel', endPtr);
