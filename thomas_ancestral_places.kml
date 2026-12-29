@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>The Thomas &amp; Close Family — Ancestral Places (c. 1437–2023)</name>
-    <description>68 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
+    <description>72 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
     <Style id="style-grandparents"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle><LineStyle><color>ff0074e3</color><width>2.5</width></LineStyle></Style>
     <Style id="style-thomas"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle><LineStyle><color>ffe8731a</color><width>2.5</width></LineStyle></Style>
     <Style id="style-stuart"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle><LineStyle><color>ff6b7900</color><width>2.5</width></LineStyle></Style>
@@ -226,6 +226,26 @@ Seafront Waterloo residence of widowed Mary Louisa Thomas née Middleton in late
         <Point><coordinates>-3.0308,53.4737,0</coordinates></Point>
       </Placemark>
       <Placemark>
+        <name>1 Litlers Terrace, Egremont (Wirral)</name>
+        <styleUrl>#style-thomas</styleUrl>
+        <description><![CDATA[Address: Wallasey / Egremont, Cheshire (CH44)
+Dates: d. 24 Jan 1887
+People: Shadrach Williams
+
+Wirral retirement home of Liverpool Dock Master Shadrach Williams, who died here aged 82 on 24 January 1887 (Chester Probate to Amlwch-born half-sister Elizabeth Jane Pritchard).]]></description>
+        <Point><coordinates>-3.0352,53.4278,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>83 Salop St &amp; St Mary's, Kirkdale</name>
+        <styleUrl>#style-thomas</styleUrl>
+        <description><![CDATA[Address: Liverpool (L4)
+Dates: 1861–1869
+People: James Wilson, Mary Anne Wilson, Margaret Louisa Middleton / Butterworth (née Wilson)
+
+Liverpool home of Shipwright James Wilson and Darlington-born Mary Anne (1861 Census RG9/2721 f.121) and St Mary's Church, Kirkdale, where daughter Margaret Louisa Wilson married Daniel Sandbach Middleton in Q1 1869.]]></description>
+        <Point><coordinates>-2.9788,53.4316,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
         <name>St Mary&apos;s Church, Kirkdale</name>
         <styleUrl>#style-thomas</styleUrl>
         <description><![CDATA[Address: Liverpool (L4 4DL)
@@ -347,6 +367,16 @@ People: Charlotte Stuart (née Palmer), William Henry Stuart
 
 Birthplace of Charlotte Palmer (c. 1853) and registration district of her Q3 1874 marriage to William Henry Stuart.]]></description>
         <Point><coordinates>-1.926,52.426,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>24 Red Hill, Stourbridge</name>
+        <styleUrl>#style-stuart</styleUrl>
+        <description><![CDATA[Address: Worcestershire (DY8 1ND)
+Dates: d. 6 Oct 1941
+People: Charlotte Stuart (née Palmer)
+
+Later home of Charlotte Stuart (née Palmer), widow of Wordsley glass manufacturer William Henry Stuart; she died here on 6 October 1941 aged 87, leaving £15,670 13s. 5d. proved by sons Robert Fielding Stuart & Frederick William Stuart.]]></description>
+        <Point><coordinates>-2.1455,52.4518,0</coordinates></Point>
       </Placemark>
       <Placemark>
         <name>St Peter&apos;s Collegiate Church, Wolverhampton</name>
@@ -598,6 +628,16 @@ Merseyside home of Leonard and Charlotte Close after relocating from Stockton; C
         <Point><coordinates>-3.0764,53.5535,0</coordinates></Point>
       </Placemark>
       <Placemark>
+        <name>Cresta, St Andrew's Rd, Blundellsands</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: Blundellsands, Merseyside (L23)
+Dates: c. 1940s–1965
+People: Leonard Close, Charlotte “Jean” Close (née Hepper), Heather Doreen Thomas (née Close)
+
+Blundellsands family home where Colonel Leonard Close (ICI Bootle) and Charlotte “Jean” Close brought up Connie, George, and Heather after moving from Stockton-on-Tees — before buying Lynwood on Eshe Road after Charles Frederick Stuart's 1965 death.]]></description>
+        <Point><coordinates>-3.0475,53.4926,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
         <name>13 Homepark House, South St, Farnham</name>
         <styleUrl>#style-close</styleUrl>
         <description><![CDATA[Address: Surrey (GU9 7QU)
@@ -792,9 +832,9 @@ Home of Adah Jeanette Emily Griffith-Jones (older sister of Monica Mary) and her
         <LineString><tessellate>1</tessellate><coordinates>-0.0982,51.3762,0 -1.3187,54.5685,0</coordinates></LineString>
       </Placemark>
       <Placemark>
-        <name>Stockton-on-Tees → 22 Warren Green, Formby</name>
+        <name>Stockton-on-Tees → Cresta, St Andrew&apos;s Rd, Blundellsands</name>
         <styleUrl>#style-close</styleUrl>
-        <LineString><tessellate>1</tessellate><coordinates>-1.3187,54.5685,0 -3.0764,53.5535,0</coordinates></LineString>
+        <LineString><tessellate>1</tessellate><coordinates>-1.3187,54.5685,0 -3.0475,53.4926,0</coordinates></LineString>
       </Placemark>
       <Placemark>
         <name>22 Warren Green, Formby → 13 Homepark House, South St, Farnham</name>
@@ -935,6 +975,26 @@ Home of Adah Jeanette Emily Griffith-Jones (older sister of Monica Mary) and her
         <name>Elwick Hall &amp; Fighting Cocks, Middleton St George → 48 Bath Lane &amp; Stockton-on-Tees</name>
         <styleUrl>#style-close</styleUrl>
         <LineString><tessellate>1</tessellate><coordinates>-1.318,54.6772,0 -1.3187,54.5685,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Cresta, St Andrew's Rd, Blundellsands → 22 Warren Green, Formby</name>
+        <styleUrl>#style-close</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-3.0475,53.4926,0 -3.0764,53.5535,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>17 Queen Anne St, 121 Park St &amp; St Barnabas, Toxteth Park → 1 Litlers Terrace, Egremont (Wirral)</name>
+        <styleUrl>#style-thomas</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.9765,53.3905,0 -3.0352,53.4278,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>83 Salop St &amp; St Mary's, Kirkdale → 30 Irwell Grove &amp; St Mary the Virgin, Eccles</name>
+        <styleUrl>#style-thomas</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-2.9788,53.4316,0 -2.3372,53.4848,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Birmingham / King's Norton → 24 Red Hill, Stourbridge</name>
+        <styleUrl>#style-stuart</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-1.926,52.426,0 -2.1455,52.4518,0</coordinates></LineString>
       </Placemark>
     </Folder>
   </Document>
