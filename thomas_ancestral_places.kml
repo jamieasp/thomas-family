@@ -26,10 +26,10 @@ Final home and churchyard resting place of William Stuart “Bill” Thomas (d. 
         <name>35 Mark Road, Hightown</name>
         <styleUrl>#style-grandparents</styleUrl>
         <description><![CDATA[Address: Merseyside (L38 0BG)
-Dates: c. 1960s–1993
-People: Jennie Aspinall (née Thomas), William Stuart “Bill” Thomas
+Dates: c. 1987–1993+
+People: William Stuart “Bill” Thomas
 
-Recorded Companies House residence of Bill Thomas while Director of The Liverpool and London Trade Protection Society Limited.]]></description>
+Hightown home bought by Bill and Eva Thomas around 1987 (succeeding the earlier family home, Brackenwood) and recorded on Companies House while Bill served as Director of The Liverpool and London Trade Protection Society Limited until November 1993.]]></description>
         <Point><coordinates>-3.0596,53.5245,0</coordinates></Point>
       </Placemark>
       <Placemark>
@@ -807,7 +807,7 @@ Home of Adah Jeanette Emily Griffith-Jones (older sister of Monica Mary) and her
         <LineString><tessellate>1</tessellate><coordinates>-5.0341,51.7128,0 -6.9447,52.3965,0</coordinates></LineString>
       </Placemark>
       <Placemark>
-        <name>35 Mark Road, Hightown → Gerna Farm, Downham</name>
+        <name>Hightown → Gerna Farm, Downham</name>
         <styleUrl>#style-grandparents</styleUrl>
         <LineString><tessellate>1</tessellate><coordinates>-3.0596,53.5245,0 -2.3335,53.8908,0</coordinates></LineString>
       </Placemark>
