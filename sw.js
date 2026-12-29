@@ -1,8 +1,8 @@
-const CACHE_NAME = 'thomas-family-v2';
+const CACHE_NAME = 'thomas-family-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './manifest.webmanifest',
+  './manifest.webmanifest?v=2',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png'
@@ -35,17 +35,18 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
 
-  if (req.mode === 'navigate') {
+  if (req.mode === 'navigate' || url.pathname.endsWith('/manifest.webmanifest')) {
     event.respondWith(
       fetch(req)
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+            const key = req.mode === 'navigate' ? './index.html' : req;
+            caches.open(CACHE_NAME).then((cache) => cache.put(key, copy));
           }
           return res;
         })
-        .catch(() => caches.match('./index.html').then((cached) => cached || caches.match('./')))
+        .catch(() => caches.match(req.mode === 'navigate' ? './index.html' : req).then((cached) => cached || caches.match('./')))
     );
     return;
   }
