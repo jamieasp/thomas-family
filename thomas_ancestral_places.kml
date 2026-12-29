@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>The Thomas &amp; Close Family — Ancestral Places (c. 1437–2023)</name>
-    <description>62 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
+    <description>68 verified ancestral locations across England, Wales, and Ireland (plus 1 collateral Canada site) traced across 19 generations from Jamie Aspinall.</description>
     <Style id="style-grandparents"><IconStyle><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle><LineStyle><color>ff0074e3</color><width>2.5</width></LineStyle></Style>
     <Style id="style-thomas"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle><LineStyle><color>ffe8731a</color><width>2.5</width></LineStyle></Style>
     <Style id="style-stuart"><IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-circle.png</href></Icon></IconStyle><LineStyle><color>ff6b7900</color><width>2.5</width></LineStyle></Style>
@@ -617,6 +617,66 @@ People: George Henry Close
 Documented 17th-century Close heartland: 200 of 268 indexed Durham & North Riding Close parish entries (1640–1700) cluster in Swaledale, corroborating the Owen cousins' family history of 1600s North East farmers.]]></description>
         <Point><coordinates>-1.9301,54.3806,0</coordinates></Point>
       </Placemark>
+      <Placemark>
+        <name>Christ Church &amp; Charlotte St, North Shields</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: Tynemouth, Northumberland (NE30)
+Dates: 1793–1842
+People: James Close & Margaret Wheeler, James Close, William Finn Close
+
+Tyneside maritime cradle of the Close shipwrights and mariners: 1793 marriage of James Close & Margaret Wheeler, 1795 baptism of shipwright James Close, 1826 baptism of William Finn Close (Charlotte St), and 1842 burial of Margaret Close (Milbourn Place).]]></description>
+        <Point><coordinates>-1.4452,55.0124,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St Peter's Church, Wallsend</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: Northumberland (NE28 6LU)
+Dates: 1816
+People: James Close, Mary Close (née Finn)
+
+Tyneside parish church where North Shields shipwright James Close married Durham-born Mary Finn on 29 October 1816 (Entry #193).]]></description>
+        <Point><coordinates>-1.5318,54.9912,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Stranton &amp; Middleton, Hartlepool</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: County Durham (TS24)
+Dates: 1848–1862
+People: James Close, Mary Close (née Finn), William Finn Close
+
+Hartlepool shipbuilding homes of James & Mary Close (Middleton, 1861; both died here 1861–62) and William Finn Close's first family (4 Jersey St, Stranton, 1861).]]></description>
+        <Point><coordinates>-1.2136,54.6868,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Cragg, Whitby</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: North Riding of Yorkshire (YO21)
+Dates: c. 1841–1861
+People: Mary Ann Close (née Ecclesfield)
+
+Historic Yorkshire seaport where Mary Ann Ecclesfield was born c. 1841 and lived as a 20-year-old dressmaker with her uncle, Whitby pilot John Pickering (1861 Census RG9/3648 f.63).]]></description>
+        <Point><coordinates>-0.6122,54.4883,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Prior Close, West Rainton &amp; Houghton-le-Spring</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: County Durham (DH4)
+Dates: 1815–1861
+People: John Reed (& Jane), Hugh Reed & Jane Welsh, Thomas Reed
+
+County Durham farming stronghold of the Reed line: John Reed (Farmer, 1815), Hugh Reed (Farmer of 100 Acres at Prior Close, m. Jane Welsh at St Michael's, Houghton-le-Spring 1837), and birthplace of Thomas Reed (c. 1848).]]></description>
+        <Point><coordinates>-1.482,54.8195,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Elwick Hall &amp; Fighting Cocks, Middleton St George</name>
+        <styleUrl>#style-close</styleUrl>
+        <description><![CDATA[Address: County Durham (TS27 / DL2)
+Dates: 1869–1891
+People: Thomas Reed, Jane Ann Reed (née Pickering), Jane Ann Close (née Reed), Henry Pickering & Ann Mothersdale
+
+Parish of Jane Anne Reed's 4 July 1869 baptism (St Paul's, Elwick Hall, #413; Stob Cottage 1871) and her parents Thomas & Jane Ann Reed's later General Havelock Hotel at Fighting Cocks, Middleton St George (1891).]]></description>
+        <Point><coordinates>-1.318,54.6772,0</coordinates></Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Hepper · McTeer · Boore (1856–1977)</name>
@@ -850,6 +910,31 @@ Home of Adah Jeanette Emily Griffith-Jones (older sister of Monica Mary) and her
         <name>Barley, Pendle → Gerna Farm, Downham</name>
         <styleUrl>#style-grandparents</styleUrl>
         <LineString><tessellate>1</tessellate><coordinates>-2.2665,53.8565,0 -2.3335,53.8908,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Christ Church &amp; Charlotte St, North Shields → Stranton &amp; Middleton, Hartlepool</name>
+        <styleUrl>#style-close</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-1.4452,55.0124,0 -1.2136,54.6868,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Stranton &amp; Middleton, Hartlepool → 48 Bath Lane &amp; Stockton-on-Tees</name>
+        <styleUrl>#style-close</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-1.2136,54.6868,0 -1.3187,54.5685,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Cragg, Whitby → 48 Bath Lane &amp; Stockton-on-Tees</name>
+        <styleUrl>#style-close</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-0.6122,54.4883,0 -1.3187,54.5685,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Prior Close, West Rainton &amp; Houghton-le-Spring → Elwick Hall &amp; Fighting Cocks, Middleton St George</name>
+        <styleUrl>#style-close</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-1.482,54.8195,0 -1.318,54.6772,0</coordinates></LineString>
+      </Placemark>
+      <Placemark>
+        <name>Elwick Hall &amp; Fighting Cocks, Middleton St George → 48 Bath Lane &amp; Stockton-on-Tees</name>
+        <styleUrl>#style-close</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-1.318,54.6772,0 -1.3187,54.5685,0</coordinates></LineString>
       </Placemark>
     </Folder>
   </Document>
