@@ -69,6 +69,7 @@ Whenever you modify any of the following in one repo, port the equivalent change
 - Whenever new ancestral places, residences, parishes, churches, or migration paths are discovered, add them to `PLACES` (with coordinates and linked `people`) and `MIGRATIONS` (where relevant) so the **Places** list, interactive map, and KML export stay complete.
 - The People-page imagery icon (`personHasImagery`) is reserved for **true historical imagery** (portraits, scanned wills, certificates, engravings, headstones) — not modern place photos. Tag any modern place photo in `DOC_SCANS` with `"modernPlace": true`.
 - Keep `README.md` up to date whenever ancestor/place counts, generation depth, date spans, major branches, or app features change (without referencing the sibling family repository).
+- Whenever photos or portraits of people are provided, in addition to adding the full image to their profile (`DOC_SCANS` / `docScans`), also crop a clean square portrait (e.g., `images/avatar_<id>.jpg`) and set `p.avatar` whenever appropriate.
 
 ## Parity Audit Procedure
 

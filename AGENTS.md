@@ -21,3 +21,6 @@ This repository (`jamieasp/thomas-family`) is one of two sibling family tree Pro
 
 ## 5. Keep `README.md` Up to Date
 - Whenever notable new ancestors, branches, generation depth, date spans, places, archival imagery, or app features (e.g., PWA, interactive tree/map) are added, update `README.md` so its live summary, counts, and highlights stay accurate (without referencing the sibling family repository).
+
+## 6. Turn Person Photos into Profile Avatars
+- Whenever photos or portraits of people are provided, in addition to adding the full image to their profile (`DOC_SCANS` / `docScans`), also create a cleanly cropped square portrait (e.g., `images/avatar_<id>.jpg`) and set `p.avatar` on their `PEOPLE` entry whenever appropriate (including cropping an individual's face from a clear group or wedding photo if they don't already have a better portrait).
