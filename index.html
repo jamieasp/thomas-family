@@ -10049,14 +10049,23 @@ function renderPedigreeTree() {
   const NODE_W = 316;
   const NODE_H = 88;
   const COL_STEP = 376;
-  const ROW_STEP = 102;
+  const ROW_GAP = 14;
   const TOP_PAD = 24;
   const LEFT_PAD = 28;
+
+  function estimateCardHeight(p) {
+    const shortRole = (p.occupation || '').split(';')[0];
+    const ageTag = getParentAgeTag(p.id);
+    const thirdText = [ageTag, shortRole].filter(Boolean).join(' · ');
+    const nameLines = Math.max(1, Math.ceil((p.name || '').length / 26));
+    const roleLines = thirdText ? Math.max(1, Math.ceil(thirdText.length / 34)) : 0;
+    return Math.max(80, 18 + nameLines * 17 + 19 + (roleLines ? 4 + roleLines * 14 : 0) + 12);
+  }
 
   const rootPerson = peopleMap[treeFocusId] || peopleMap['jamie'];
   const placed = new Map();
   const edges = [];
-  let leafRow = 0;
+  let nextY = TOP_PAD;
 
   function layout(id, depth) {
     const p = peopleMap[id];
@@ -10064,14 +10073,22 @@ function renderPedigreeTree() {
     const visParents = getVisibleParents(p);
     const isCollapsed = treeCollapsed.has(id);
     const x = LEFT_PAD + depth * COL_STEP;
+    const h = estimateCardHeight(p);
     let y;
 
     if (!visParents.length || isCollapsed) {
-      y = TOP_PAD + leafRow * ROW_STEP;
-      leafRow++;
+      y = nextY;
+      nextY += h + ROW_GAP;
     } else {
-      const childYs = visParents.map(pid => layout(pid, depth + 1)).filter(v => v !== null);
-      y = childYs.length ? (childYs[0] + childYs[childYs.length - 1]) / 2 : (TOP_PAD + leafRow * ROW_STEP);
+      const startY = nextY;
+      const childMids = visParents.map(pid => layout(pid, depth + 1)).filter(v => v !== null);
+      if (childMids.length) {
+        const mid = (childMids[0] + childMids[childMids.length - 1]) / 2;
+        y = Math.max(startY, mid - h / 2);
+      } else {
+        y = nextY;
+      }
+      nextY = Math.max(nextY, y + h + ROW_GAP);
       const mx = x + NODE_W + 32;
       visParents.forEach(pid => {
         const target = placed.get(pid);
@@ -10080,10 +10097,10 @@ function renderPedigreeTree() {
             fromId: id,
             toId: pid,
             x1: x + NODE_W,
-            y1: y + NODE_H / 2,
+            y1: y + h / 2,
             mx,
             x2: target.x,
-            y2: target.y + NODE_H / 2,
+            y2: target.y + target.h / 2,
             branch: target.person.branch,
             dashed: target.person.certainty === 'Strong lead'
           });
@@ -10095,12 +10112,13 @@ function renderPedigreeTree() {
       person: p,
       x,
       y,
+      h,
       depth,
       hasParents: visParents.length > 0,
       isCollapsed,
       hiddenCount: isCollapsed ? countHiddenAncestors(id) : 0
     });
-    return y;
+    return y + h / 2;
   }
 
   layout(rootPerson.id, 0);
@@ -10109,7 +10127,7 @@ function renderPedigreeTree() {
   const maxDepth = Math.max(0, ...[...placed.values()].map(n => n.depth));
   placed.forEach(n => {
     if (n.x + NODE_W > maxX) maxX = n.x + NODE_W;
-    if (n.y + NODE_H > maxY) maxY = n.y + NODE_H;
+    if (n.y + n.h > maxY) maxY = n.y + n.h;
   });
   treeBounds = { width: maxX + 48, height: maxY + 40 };
   lastPedigreeLayout = { placed, edges, maxDepth, NODE_W, NODE_H, COL_STEP, LEFT_PAD, rootGen: rootPerson.gen };
@@ -10170,19 +10188,19 @@ function renderPedigreeTree() {
     ].filter(Boolean).join(' · ');
 
     cardsHtml += `
-      <div class="t-node absolute" data-pid="${p.id}" style="left:${n.x}px; top:${n.y}px; width:${NODE_W}px; height:${NODE_H}px;"
+      <div class="t-node absolute" data-pid="${p.id}" style="left:${n.x}px; top:${n.y}px; width:${NODE_W}px; height:${n.h}px;"
         onmouseenter="highlightTreeLineage('${p.id}')" onmouseleave="clearTreeHighlight()">
         <div role="button" tabindex="0" onclick="handleTreeNodeTap('${p.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPerson('${p.id}');}"
           class="t-node-card relative w-full h-full px-3.5 py-2 flex items-center gap-2.5 rounded-xl bg-[var(--card)] border ${borderCls} md-elev-1 hover:border-[var(--primary)] hover:md-elev-2 transition cursor-pointer overflow-hidden">
           <span class="absolute left-0 top-0 bottom-0 w-1 branch-bg-${p.branch}"></span>
           ${avatarHTML(p, 'w-10 h-10')}
           <div class="min-w-0 flex-1">
-            <div class="text-[13px] font-medium text-[var(--foreground)] leading-tight" style="${focusBtn ? 'padding-right:20px;' : ''}display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">${p.name}</div>
+            <div class="text-[13px] font-medium text-[var(--foreground)] leading-tight" style="${focusBtn ? 'padding-right:20px;' : ''}">${p.name}</div>
             <div class="flex items-center gap-1.5 mt-0.5">
-              <span class="text-[11px] text-[var(--muted-foreground)] truncate">${subMeta}</span>
+              <span class="text-[11px] text-[var(--muted-foreground)]">${subMeta}</span>
               ${certDot(p.certainty, 'w-3.5 h-3.5')}
             </div>
-            ${thirdLineHtml ? `<div class="text-[10px] text-[var(--placeholder)] truncate mt-0.5">${thirdLineHtml}</div>` : ''}
+            ${thirdLineHtml ? `<div class="text-[10px] text-[var(--placeholder)] leading-tight mt-0.5">${thirdLineHtml}</div>` : ''}
           </div>
           ${focusBtn}
         </div>
@@ -10468,8 +10486,8 @@ function exportTreeSVG() {
       const line3 = (ageTag ? `${ageTag} · ${role}` : role).slice(0, 36);
       body += `
         <g transform="translate(${n.x},${n.y})">
-          <rect width="${NODE_W}" height="${NODE_H}" rx="10" fill="#ffffff" stroke="${isLead ? '#dc2626' : '#cbd5e1'}" stroke-width="1.2" ${isLead ? 'stroke-dasharray="5 3"' : ''}/>
-          <rect x="0" y="0" width="4" height="${NODE_H}" rx="2" fill="${col}"/>
+          <rect width="${NODE_W}" height="${n.h || NODE_H}" rx="10" fill="#ffffff" stroke="${isLead ? '#dc2626' : '#cbd5e1'}" stroke-width="1.2" ${isLead ? 'stroke-dasharray="5 3"' : ''}/>
+          <rect x="0" y="0" width="4" height="${n.h || NODE_H}" rx="2" fill="${col}"/>
           <text x="14" y="26" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f1f1f">${escapeXml(p.name)}</text>
           <text x="14" y="44" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#5f6368">${escapeXml(p.dates || p.relation)}</text>
           <text x="14" y="58" font-family="Roboto, Arial, sans-serif" font-size="9.5" fill="#80868b">${escapeXml(line3)}</text>
